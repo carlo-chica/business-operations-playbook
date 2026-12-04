@@ -29,3 +29,6 @@ This is an AI-assisted portfolio demonstration by Carlo Chica. Examples are fict
 
 ## Notion-derived design
 The [fractional integrator cadence](operating-cadence.md) and [decision and friction register](accountability-template.md) are anonymized reconstructions of personal Notion designs. The first-14-days plan is a supplemental demonstration.
+
+## Additional authored portfolio framework
+[procurement pipeline](procurement-pipeline.md) is an anonymized reconstruction of a user-authored, AI-assisted controlled-pilot design.
