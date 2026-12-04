@@ -1,20 +1,17 @@
-# Accountability and decision register
+# Decision and operational friction register
 
-## Work tracker
-| Outcome | Accountable owner | Due date | Acceptance evidence | Status | Blocker / next action |
-|---|---|---|---|---|---|
-| Example: validate intake checklist | Delivery lead | Day 10 | Completed pilot checklist | Proposed | Obtain sample intake |
+Adapted from a personal Notion integrator design; all sample records are fictional.
 
-## Decision rights
-| Decision | Accountable | Consulted | Boundary |
-|---|---|---|---|
-| Routine task sequencing | Operations lead | Team lead | Within approved capacity and commitments |
-| Customer scope or pricing change | Founder | Operations lead | Explicit approval before commitment |
-| Delivery recovery | Delivery lead | Operations lead | Escalate changes affecting agreed obligations |
+| Issue | Related project | Impact | Root cause status | Proposed solution | Owner | State | Escalate? |
+|---|---|---|---|---|---|---|---|
+| Missing intake fields | Service delivery | High | Suspected | Validate inputs before scheduling | Delivery lead | Open | Yes |
+| Unclear task owner | Internal improvement | Medium | Suspected | Assign one accountable role | Operations lead | Mitigating | No |
 
-## Decision log
-| ID | Decision required | Options | Evidence | Approver | Outcome/date | Follow-up |
+Maintain views for all issues, open issues, high-impact unresolved issues, and resolved archive. Verify the high-impact view uses AND logic, rather than showing every open low-impact issue.
+
+## Decision register
+| Decision ID | Question | Options | Evidence | Approver | Status | Next action |
 |---|---|---|---|---|---|---|
-| DEMO-01 | Pilot revised intake | Pilot / defer | Sample intake review | Operations lead, if delegated | Pending | Confirm authority |
+| DEMO-01 | Reallocate two hours | Defer / reassign | Capacity review | Founder or delegated owner | Pending | Confirm authority |
 
-Record exceptions with impact, owner, next update and escalation trigger. Unknown evidence stays unknown; blocked actions are not marked complete.
+Close issues only when mitigation evidence is recorded. Never treat suspected causes as confirmed.
