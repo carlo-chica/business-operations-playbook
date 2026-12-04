@@ -26,3 +26,6 @@ flowchart LR
 Adapt roles, meeting cadence, thresholds and permissions to the actual business. Obtain owner approval before implementing changes. Measure delivery, quality, capacity and financial outcomes together.
 
 This is an AI-assisted portfolio demonstration by Carlo Chica. Examples are fictional, not client results or approved production policies.
+
+## Notion-derived design
+The [fractional integrator cadence](operating-cadence.md) and [decision and friction register](accountability-template.md) are anonymized reconstructions of personal Notion designs. The first-14-days plan is a supplemental demonstration.
