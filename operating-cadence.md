@@ -1,14 +1,25 @@
-# Weekly operating cadence
-Version 0.1 | Proposed template for a small remote service business.
+# Fractional integrator operating cadence
 
-| Forum | Owner | Inputs | Output |
-|---|---|---|---|
-| Monday, 30 minutes | Operations lead | Priorities, capacity, delivery risks | Named owners, due dates, acceptance criteria |
-| Midweek, asynchronous | Team leads | Exceptions and blocked work | Recovery actions or escalation |
-| Friday, asynchronous | Operations lead | Actual results, variance, next risks | Founder summary and decision requests |
-| Monthly, 45 minutes | Founder + operations lead | Margin, cash, quality, capacity and trends | Approved priorities and resource decisions |
+Reconstructed from a personal Notion operating-system design. No live records or client identifiers are included.
 
-Use the task system as the work record. Meetings resolve decisions, not repeat status. Escalate critical issues immediately instead of waiting for a scheduled forum.
+## Control center
 
-## Example
-A fictional delivery team has 10 jobs due and 9 accepted on time: 90% on-time delivery against an illustrative 95% target. The delivery lead investigates the missed job, records its cause and proposes a recovery action. Review the following week; do not assume the intervention worked without evidence.
+| View | Management purpose |
+|---|---|
+| Executive overview | Priorities, decisions and exceptions |
+| Strategic delivery | Project ownership and milestones |
+| Founder support | Delegated work and decisions |
+| Friction register | Impact, suspected cause, mitigation and escalation |
+| Decision history | Traceable approvals |
+| Weekly pulse | Wins, momentum and capacity |
+
+## Weekly alignment
+1. Review strategic-delivery wins and founder-support wins separately.
+2. Link unresolved issues to affected projects; identify impact, owner, proposed solution and escalation need.
+3. Reconcile hours assigned to strategic work and founder support against available capacity.
+4. Set overall momentum to green, amber or red using agreed criteria; proposed: red for critical unresolved blockers, amber for manageable exceptions, green otherwise.
+5. Record decisions and confirm next actions with owners.
+
+Example (fictional): 12 strategic hours plus 10 founder-support hours against 20 available gives 110% load. Escalate the two-hour over-allocation and agree a revised plan.
+
+Proposed cadence: weekly with immediate escalation for critical risks. This design is not evidence of production adoption.
